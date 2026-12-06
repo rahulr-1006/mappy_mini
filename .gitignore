@@ -22,6 +22,10 @@ backend/data/mappy.db-shm
 # macOS
 .DS_Store
 
+# editor / tool leftovers
+.Rhistory
+*.log
+
 # local only
 HANDOFF.md
 DEMO.md
