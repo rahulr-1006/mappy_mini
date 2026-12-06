@@ -50,7 +50,7 @@ over time; it is only the thing to clear when reproducing a single table.
 
 ## The golden suite table
 
-This reproduces the six-prompt table under **Evaluation**, and the 50% / 93%
+This reproduces the six-prompt golden suite table under **Evaluation**, and the 50% / 93%
 figures quoted in the README.
 
 Six fixed prompts, three for requirements and three for diagrams, defined at
@@ -96,12 +96,12 @@ The Evaluations tab in the UI runs the same thing if you would rather click it.
 
 ## The head-to-head table
 
-Reproduces the two-row table under **What I built**.
+Reproduces the two-row head-to-head table under **Evaluation**.
 
 One prompt, "a satellite ground station that tracks a single LEO spacecraft",
 run through each model back to back so the rows are comparable by construction.
-This is the fix for the README's own criticism of the provider table, which
-compares runs that were never controlled against each other.
+Unlike the provider table in the Evaluations tab, which is assembled from
+whatever is in the evaluation log, these runs are controlled against each other.
 
 ```bash
 curl -X POST localhost:8000/evaluations/head-to-head \
